@@ -4,6 +4,18 @@
     --primary-color: red;
 }
 
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('../assets/fonts/playfair-display-variable.ttf');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Roboto;
+  src: url('../assets/fonts/roboto-variable.ttf');
+  font-display: swap;
+}
+
 body {
     padding: 1em;
 }
