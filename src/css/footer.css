@@ -1,0 +1,70 @@
+footer {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+
+    position: relative;
+
+    color: white;
+    padding-top: 24px;
+}
+
+.rectangle {
+    position: absolute;
+    width: calc(100% + 24px + 24px);
+    height: calc(100% + 24px);
+    background: #118AB2;
+    z-index: -1;
+    inset: 0 -24px;
+}
+
+.footer-information {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.footer-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-heading > h1 {
+    align-self: center;
+}
+
+.footer-heading > p {
+    font-size: 1.2rem;
+    line-height: calc(1.2rem + 6px);
+}
+
+.footer-normal-contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-normal-contacts > p:nth-child(2) {
+    margin-left: 5px;
+}
+
+.footer-contacts {
+    display: flex;
+    gap: 24px;
+    align-self: center;
+}
+
+.footer-contacts img {
+    width: 32px;
+}
+
+.footer-image-replacement > img {
+    width: 100%;
+}
+
+.footer-pic > img {
+    position: absolute;
+    width: calc(100% + 24px + 24px);
+    left: -24px;
+}
