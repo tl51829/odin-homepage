@@ -108,9 +108,8 @@ footer {
         padding-bottom: 48px;
     }
 
-    .footer-image-replacement  {
+    .footer-image-replacement {
         max-width: min(40%, 320px);
-        /* max-width: 326px; */
     }
 
     .footer-pic {
@@ -127,5 +126,16 @@ footer {
 
     .footer-information {
         max-width: min(100%, 325px);
+    }
+}
+
+@media (width > 1200px) {
+    footer {
+        padding-bottom: 24px;
+        gap: 32px;
+    }
+
+    .footer-image-replacement {
+        max-width: min(40%, 600px);
     }
 }
