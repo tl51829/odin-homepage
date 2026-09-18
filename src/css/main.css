@@ -88,3 +88,13 @@ main {
     color: #57595B;
     line-height: calc(1rem + 4px);
 }
+
+@media (width > 600px) {
+    main h1 {
+        align-self: flex-start;
+    }
+
+    main {
+        margin: 0 64px;
+    }
+}
