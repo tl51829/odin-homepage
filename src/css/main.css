@@ -33,6 +33,12 @@ main {
     color: white;
     line-height: calc(2rem + 12px);
     text-align: center;
+
+    transition: color 500ms;
+}
+
+.main-screenshot:hover {
+    color: black;
 }
 
 .main-card:nth-of-type(1) .main-screenshot {

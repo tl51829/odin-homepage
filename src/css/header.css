@@ -37,6 +37,8 @@ header {
   font-family: 'Playfair Display';
   color: #FB6C00;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+
+  animation: slide-in 0.7s ease-out forwards 1;
 }
 
 .header-card {
@@ -64,6 +66,18 @@ header {
 
 .header-contacts img {
   width: 28px;
+}
+
+@keyframes slide-in {
+    from {
+        display: none;
+        opacity: 0;
+    }
+
+    to {
+        display: block;
+        opacity: 1;
+    }
 }
 
 @media (width > 600px) and (width <= 1200px) {
